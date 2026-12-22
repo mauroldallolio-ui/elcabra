@@ -304,6 +304,24 @@ nav ul a:hover { color: #000; text-decoration: underline; text-decoration-color:
   text-align: center;
 }
 .btn-cta-secondary:hover { border-color: var(--yellow); color: var(--yellow); }
+.btn-cta-download {
+  display: block;
+  margin-top: 0.8rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: #ffffff;
+  color: var(--black);
+  padding: 0.95rem 2rem;
+  text-decoration: none;
+  border-radius: 2px;
+  text-align: center;
+  transition: all 0.2s;
+}
+.btn-cta-download small { display: block; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.12em; margin-top: 0.25rem; opacity: 0.7; }
+.btn-cta-download:hover { background: var(--yellow); transform: translateY(-2px); }
 
 /* MARQUEE */
 .marquee-wrap {
@@ -1121,7 +1139,7 @@ nav ul a.nav-active { color: #000; font-weight: 700; text-decoration: underline;
 .mash iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 .mash .yt-play { pointer-events: none; }
 .mash:not(.is-center) .yt-play { display: none; }
-.mash-title { position: absolute; left: 0; right: 0; bottom: 0; padding: .5rem .7rem; font-family: 'Space Mono', monospace; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-align: left; pointer-events: none; }
+.mash-title { display: none; position: absolute; left: 0; right: 0; bottom: 0; padding: .5rem .7rem; font-family: 'Space Mono', monospace; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-align: left; pointer-events: none; }
 @media (max-width: 700px) {
   .mashups-row { gap: .4rem; }
   .mash { flex-basis: 25%; }
@@ -1233,6 +1251,7 @@ nav ul a.nav-active { color: #000; font-weight: 700; text-decoration: underline;
   <div class="hero-cta-box">
     <a href="https://instagram.com/mauro.l.d" target="_blank" class="btn-cta-main" data-en="📩 Hit me on Instagram">📩 Escribime por Instagram</a>
     <a href="#mixes" class="btn-cta-secondary" data-en="Listen to sets first">Escuchar sets primero</a>
+    <a href="https://drive.google.com/drive/folders/1_EE96ZhZSQdPAFTSESoUp46A-Ngv96f4" target="_blank" rel="noopener" class="btn-cta-download">⬇ Free Download<small data-en="The 3 mashups">Los 3 mashups</small></a>
   </div>
 </section>
 
