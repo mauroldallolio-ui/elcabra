@@ -26,7 +26,7 @@
   --red: #C0392B;
   --red2: #e74c3c;
   --cream: #ffffff;
-  --muted: #b8a8d0;
+  --muted: #ffffff;
   --border: rgba(255,255,255,0.12);
   --border-y: rgba(245,230,66,0.4);
 }
@@ -60,15 +60,15 @@ body::after {
 /* NAV */
 nav {
   position: fixed;
-  top: 36px; left: 0; right: 0;
+  top: 0; left: 0; right: 0;
   z-index: 100;
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 1rem 3rem;
-  background: rgba(74,56,96,0.97);
+  background: rgba(255,255,255,0.97);
   backdrop-filter: blur(10px);
-  border-bottom: 1px solid var(--border);
+  border-bottom: 1px solid rgba(26,26,26,0.12);
 }
 
 .nav-logo {
@@ -85,11 +85,11 @@ nav ul a {
   font-size: 0.87rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
-  color: rgba(255,255,255,0.7);
+  color: #1a1a1a;
   text-decoration: none;
   transition: color 0.2s;
 }
-nav ul a:hover { color: var(--yellow); }
+nav ul a:hover { color: #000; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
 .nav-booking {
   font-family: 'Space Mono', monospace;
@@ -136,7 +136,9 @@ nav ul a:hover { color: var(--yellow); }
   font-size: 0.87rem;
   letter-spacing: 0.3em;
   text-transform: uppercase;
-  color: var(--red);
+  color: #ffffff;
+  font-weight: 700;
+  text-shadow: 0 0 3px #000, 0 0 6px rgba(0,0,0,.9), 0 1px 12px rgba(0,0,0,.8);
   margin-bottom: 2rem;
   position: relative;
   z-index: 2;
@@ -150,7 +152,7 @@ nav ul a:hover { color: var(--yellow); }
   display: block;
   width: 40px;
   height: 1px;
-  background: var(--red);
+  background: #ffffff;
 }
 
 .hero-logo {
@@ -302,6 +304,24 @@ nav ul a:hover { color: var(--yellow); }
   text-align: center;
 }
 .btn-cta-secondary:hover { border-color: var(--yellow); color: var(--yellow); }
+.btn-cta-download {
+  display: block;
+  margin-top: 0.8rem;
+  font-family: 'Space Mono', monospace;
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: #ffffff;
+  color: var(--black);
+  padding: 0.95rem 2rem;
+  text-decoration: none;
+  border-radius: 2px;
+  text-align: center;
+  transition: all 0.2s;
+}
+.btn-cta-download small { display: block; font-size: 0.72rem; font-weight: 400; letter-spacing: 0.12em; margin-top: 0.25rem; opacity: 0.7; }
+.btn-cta-download:hover { background: var(--yellow); transform: translateY(-2px); }
 
 /* MARQUEE */
 .marquee-wrap {
@@ -710,15 +730,15 @@ footer {
   letter-spacing: 0.15em;
   text-transform: uppercase;
   background: transparent;
-  color: rgba(255,255,255,0.45);
-  border: 1px solid rgba(255,255,255,0.18);
+  color: rgba(26,26,26,0.6);
+  border: 1px solid rgba(26,26,26,0.25);
   padding: 0.38rem 0.65rem;
   cursor: pointer;
   transition: all 0.2s;
   margin-right: 0.3rem;
 }
 .lang-btn.active,
-.lang-btn:hover { color: var(--yellow); border-color: var(--yellow); }
+.lang-btn:hover { color: #000; background: var(--yellow); border-color: var(--yellow); }
 
 /* DISCOS */
 .discos-full { max-width: 1200px; margin: 0 auto; padding: 0 3rem 7rem; }
@@ -910,8 +930,7 @@ footer {
 .discos-footer-link:hover { color: var(--cream); border-bottom-color: var(--cream); }
 
 @media (max-width: 768px) {
-  .top-bar-text { display: none; }
-  nav { top: 36px; }
+  nav { top: 0; }
 }
 
 
@@ -933,15 +952,15 @@ footer {
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(26,26,46,0.82) 0%,
-    rgba(26,26,46,0.55) 45%,
-    rgba(26,26,46,0.90) 100%
+    rgba(26,26,26,0.82) 0%,
+    rgba(26,26,26,0.55) 45%,
+    rgba(26,26,26,0.90) 100%
   );
 }
 
 
 /* NAV ACTIVE */
-nav ul a.nav-active { color: var(--yellow); }
+nav ul a.nav-active { color: #000; font-weight: 700; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 3px; text-underline-offset: 6px; }
 
 
 /* MIX META */
@@ -1098,7 +1117,7 @@ nav ul a.nav-active { color: var(--yellow); }
 .yt-hint { position: absolute; left: 1.25rem; bottom: 1.1rem; font-family: 'Space Mono', monospace; font-size: 0.95rem; letter-spacing: .18em; text-transform: uppercase; color: #fff; background: rgba(0,0,0,.6); padding: .45rem .8rem; }
 .yt-caption { font-family: 'Space Mono', monospace; font-size: 0.87rem; letter-spacing: .15em; margin-top: .8rem; text-transform: uppercase; text-align: right; }
 .yt-caption a { color: var(--yellow); text-decoration: none; }
-.hero { padding-top: 7rem; justify-content: flex-start; }
+.hero { padding-top: 5.5rem; justify-content: flex-start; }
 .hero .hero-tag { margin-bottom: 1rem; }
 .hero .hero-logo { width: min(280px, 60vw); margin-bottom: 1.2rem; }
 .hero-video { width: min(900px, 100%, calc((100vh - 25rem) * 16 / 9)); min-width: min(560px, 100%); }
@@ -1108,7 +1127,30 @@ nav ul a.nav-active { color: var(--yellow); }
   .yt-play svg { width: 64px; height: 45px; }
   .yt-hint { font-size: 0.78rem; left: .6rem; bottom: .6rem; }
 }
+/* ── MASHUPS: 3 en fila, se reproduce el del medio ── */
+.mashups { position: relative; z-index: 2; width: min(1100px, 100%); margin: 0 auto 2.5rem; }
+.mashups-label { font-family: 'Space Mono', monospace; font-size: 0.95rem; letter-spacing: .3em; text-transform: uppercase; color: #fff; margin-bottom: 1rem; text-shadow: 0 2px 10px rgba(0,0,0,.8); }
+.mashups-row { display: flex; align-items: center; justify-content: center; gap: 1rem; }
+.mash { position: relative; flex: 0 0 27%; aspect-ratio: 16 / 9; background: #000; border: 2px solid rgba(255,255,255,.25); overflow: hidden; cursor: pointer; padding: 0; transition: flex-basis .35s ease, opacity .35s ease, border-color .2s; opacity: .55; }
+.mash.is-center { flex-basis: 42%; opacity: 1; border: 3px solid var(--yellow); box-shadow: 0 20px 60px rgba(0,0,0,.55); }
+.mash:hover { opacity: .85; }
+.mash.is-center:hover { opacity: 1; }
+.mash img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.mash iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.mash .yt-play { pointer-events: none; }
+.mash:not(.is-center) .yt-play { display: none; }
+.mash-title { display: none; position: absolute; left: 0; right: 0; bottom: 0; padding: .5rem .7rem; font-family: 'Space Mono', monospace; font-size: .8rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: #fff; background: linear-gradient(transparent, rgba(0,0,0,.85)); text-align: left; pointer-events: none; }
+@media (max-width: 700px) {
+  .mashups-row { gap: .4rem; }
+  .mash { flex-basis: 25%; }
+  .mash.is-center { flex-basis: 46%; }
+  .mash .yt-play svg { width: 44px; height: 31px; }
+  .mash-title { font-size: .6rem; padding: .3rem .4rem; }
+  .mash:not(.is-center) .mash-title { display: none; }
+  .mashups-label { font-size: .8rem; }
+}
 </style>
+
 
 <style>
 .about-section {
@@ -1151,20 +1193,11 @@ nav ul a.nav-active { color: var(--yellow); }
 </head>
 <body>
 
-<!-- TOP BAR -->
-<a href="https://archive.org/details/@mauro_dall_apos_olio/uploads" target="_blank" class="top-bar">
-  <span class="top-bar-label">GOAT MUSIC BLOG</span>
-  <span class="top-bar-sep">—</span>
-  <span class="top-bar-text">Archivo completo en Archive.org</span>
-  <span class="top-bar-arrow">→</span>
-</a>
-
 <!-- NAV -->
 <nav>
   <ul>
     <li><a href="#about">About</a></li>
     <li><a href="#mixes">Mixes</a></li>
-    <li><a href="#discos" data-en="Blog">Blog</a></li>
     <li><a href="#shows">Shows</a></li>
     <li><a href="#video">Video</a></li>
   </ul>
@@ -1188,6 +1221,26 @@ nav ul a.nav-active { color: var(--yellow); }
     </div>
     <p class="yt-caption"><a href="https://www.youtube.com/watch?v=JMWHbzLIe2Q" target="_blank" rel="noopener" data-en="Watch on YouTube ↗">Ver en YouTube ↗</a></p>
   </div>
+  <div class="mashups" id="mashups">
+    <div class="mashups-label">Mashups · Cabra</div>
+    <div class="mashups-row" id="mashups-row">
+      <button type="button" class="mash" data-yt="msFa-58pry8" aria-label="Mashup Beef Boy x Ay Lorena">
+        <img src="https://i.ytimg.com/vi/msFa-58pry8/hqdefault.jpg" alt="Mashup Beef Boy x Ay Lorena — Cabra" loading="lazy">
+        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6 1.4-5.3 1.4-16.3 1.4-16.3s0-11-1.4-16.3z" fill="#C0392B"/><path d="M27 34V14l18 10z" fill="#fff"/></svg></span>
+        <span class="mash-title">Beef Boy x Ay Lorena</span>
+      </button>
+      <button type="button" class="mash is-center" data-yt="H1OqxaLoirI" aria-label="Mashup Aparentemente x Work">
+        <img src="https://i.ytimg.com/vi/H1OqxaLoirI/hqdefault.jpg" alt="Mashup Aparentemente x Work — Cabra" loading="lazy">
+        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6 1.4-5.3 1.4-16.3 1.4-16.3s0-11-1.4-16.3z" fill="#C0392B"/><path d="M27 34V14l18 10z" fill="#fff"/></svg></span>
+        <span class="mash-title">Aparentemente x Work</span>
+      </button>
+      <button type="button" class="mash" data-yt="FHS_ZTmzfdw" aria-label="Mashup Rude Boy x DJ Tao">
+        <img src="https://i.ytimg.com/vi/FHS_ZTmzfdw/hqdefault.jpg" alt="Mashup Rude Boy x DJ Tao — Cabra" loading="lazy">
+        <span class="yt-play" aria-hidden="true"><svg viewBox="0 0 68 48" width="68" height="48"><path d="M66.5 7.7c-.8-2.9-3-5.2-5.9-6C55.3.3 34 .3 34 .3s-21.3 0-26.6 1.4c-2.9.8-5.1 3.1-5.9 6C.1 13 .1 24 .1 24s0 11 1.4 16.3c.8 2.9 3 5.2 5.9 6C12.7 47.7 34 47.7 34 47.7s21.3 0 26.6-1.4c2.9-.8 5.1-3.1 5.9-6 1.4-5.3 1.4-16.3 1.4-16.3s0-11-1.4-16.3z" fill="#C0392B"/><path d="M27 34V14l18 10z" fill="#fff"/></svg></span>
+        <span class="mash-title">Rude Boy x DJ Tao</span>
+      </button>
+    </div>
+  </div>
   <div class="hero-open-format">Open Format</div>
   <div class="hero-genres">
     <span class="genre-tag">Cumbia</span>
@@ -1198,6 +1251,7 @@ nav ul a.nav-active { color: var(--yellow); }
   <div class="hero-cta-box">
     <a href="https://instagram.com/mauro.l.d" target="_blank" class="btn-cta-main" data-en="📩 Hit me on Instagram">📩 Escribime por Instagram</a>
     <a href="#mixes" class="btn-cta-secondary" data-en="Listen to sets first">Escuchar sets primero</a>
+    <a href="https://drive.google.com/drive/folders/1_EE96ZhZSQdPAFTSESoUp46A-Ngv96f4" target="_blank" rel="noopener" class="btn-cta-download">⬇ Free Download<small data-en="The 3 mashups">Los 3 mashups</small></a>
   </div>
 </section>
 
@@ -1416,39 +1470,6 @@ nav ul a.nav-active { color: var(--yellow); }
 </div>
 
 
-<!-- LEGIT STORE — sesión en vivo -->
-<div class="video-full fade-up" id="legit">
-  <div class="section-label" style="max-width:1200px;margin:0 auto 1rem;" data-en="Live session">Sesión en vivo</div>
-  <h2 class="section-title" style="max-width:1200px;margin:0 auto 2rem;padding:0 3rem;">LEGIT STORE VALENCIA<br>#01 SESIÓN LIVE</h2>
-  <div style="max-width:1200px;margin:0 auto;padding:0 3rem 2rem;">
-    <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;border:3px solid #1a1a1a;background:#1a1a1a;">
-      <iframe
-        src="https://archive.org/embed/legit-store-valencia-01-sesion-live-dj-cabra"
-        title="El Cabra — Legit Store Valencia"
-        style="position:absolute;top:0;left:0;width:100%;height:100%;border:none;"
-        webkitallowfullscreen="true"
-        mozallowfullscreen="true"
-        allowfullscreen>
-      </iframe>
-    </div>
-    <p style="font-family:'Space Mono',monospace;font-size:0.65rem;letter-spacing:0.15em;color:rgba(255,255,255,0.5);margin-top:1rem;text-transform:uppercase;text-align:right;">Legit Store Valencia · 2024</p>
-  </div>
-</div>
-
-<!-- DISCOS -->
-<div class="discos-full fade-up" id="discos">
-  <div class="section-label" data-en="Listen">Escuchar</div>
-  <h2 class="section-title"><a href="https://archive.org/details/@mauro_dall_apos_olio/uploads" target="_blank" class="goat-title-link">GOAT MUSIC BLOG</a></h2>
-  <p class="goat-sub" data-en="personal selection">selección personal</p>
-  <div class="discos-grid" id="discos-grid">
-    <div class="disco-loading">Cargando discos…</div>
-  </div>
-  <div class="discos-footer">
-    <span class="discos-footer-count" id="discos-count"></span>
-    <a href="https://archive.org/details/@mauro_dall_apos_olio/uploads" target="_blank" class="discos-footer-link">Ver archivo completo →</a>
-  </div>
-</div>
-
 <!-- BOOKING -->
 <div class="booking-section" id="booking">
   <div class="booking-big">
@@ -1503,26 +1524,6 @@ document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
 </script>
 
 <script>
-/* ── Archive.org discos loader (JSONP) ── */
-function _archiveDiscosCallback(data) {
-  var grid = document.getElementById('discos-grid');
-  if (!grid) return;
-  var docs = (data.response && data.response.docs) ? data.response.docs : [];
-  docs = docs.filter(function(d){ return d.identifier !== 'dire-straits-sultans-of-swing_202605'; });
-  if (!docs.length) {
-    grid.innerHTML = '<div class="disco-loading">No se encontraron discos.</div>';
-    return;
-  }
-  var countEl = document.getElementById('discos-count');
-  if (countEl) countEl.textContent = docs.length + ' discos';
-  grid.style.display = 'none';
-}
-(function() {
-  var s = document.createElement('script');
-  s.src = 'https://archive.org/advancedsearch.php?q=uploader%3Amauroldallolio+AND+mediatype%3Aaudio&fl[]=identifier&fl[]=title&output=json&rows=50&sort[]=addeddate+desc&callback=_archiveDiscosCallback';
-  document.head.appendChild(s);
-})();
-
 /* ── Language switcher ── */
 function setLang(lang) {
   /* Elements with plain-text data-en attribute */
@@ -1559,7 +1560,7 @@ function setLang(lang) {
 <script>
 /* ── Nav active state on scroll ── */
 (function() {
-  var ids = ['about','mixes','discos','shows','video','booking'];
+  var ids = ['about','mixes','shows','video','booking'];
   var links = document.querySelectorAll('nav ul a');
   function update() {
     var y = window.scrollY + 120;
@@ -1616,6 +1617,43 @@ setLang = function(lang) {
     f.setAttribute('allowfullscreen', '');
     box.innerHTML = '';
     box.appendChild(f);
+  });
+})();
+</script>
+<script>
+/* ── Mashups: el del medio se reproduce; tocar uno de los costados lo pasa al medio ── */
+(function () {
+  var row = document.getElementById('mashups-row');
+  if (!row) return;
+  function stopAll() {
+    row.querySelectorAll('.mash').forEach(function (m) {
+      var f = m.querySelector('iframe');
+      if (f) { f.remove(); m.querySelectorAll('img,.yt-play,.mash-title').forEach(function (e) { e.style.display = ''; }); }
+    });
+  }
+  row.addEventListener('click', function (e) {
+    var card = e.target.closest('.mash');
+    if (!card) return;
+    if (!card.classList.contains('is-center')) {
+      stopAll();
+      var cards = Array.prototype.slice.call(row.children);
+      var center = row.querySelector('.is-center');
+      center.classList.remove('is-center');
+      card.classList.add('is-center');
+      // keep the chosen one in the middle
+      if (cards.indexOf(card) === 0) row.insertBefore(card, center.nextSibling);
+      else row.insertBefore(card, center);
+      return;
+    }
+    if (card.querySelector('iframe')) return;
+    var f = document.createElement('iframe');
+    f.src = 'https://www.youtube.com/embed/' + card.getAttribute('data-yt') + '?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+    f.title = card.getAttribute('aria-label');
+    f.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
+    f.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+    f.setAttribute('allowfullscreen', '');
+    card.querySelectorAll('img,.yt-play,.mash-title').forEach(function (e) { e.style.display = 'none'; });
+    card.appendChild(f);
   });
 })();
 </script>
